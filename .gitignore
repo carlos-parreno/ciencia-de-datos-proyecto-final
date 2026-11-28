@@ -1,0 +1,12 @@
+# Entorno virtual y archivos temporales de Python y Jupyter
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Datos originales y archivos generados
+/data/raw/
+/data/processed/
+
+# Configuración local con posibles credenciales
+.env
