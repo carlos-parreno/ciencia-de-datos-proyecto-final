@@ -44,9 +44,8 @@ El proyecto analizará cómo varía la duración de la hospitalización según e
 | **4. ¿Qué licencia tiene? ¿Permite uso académico o comercial?** | La licencia Creative Commons Attribution (CC BY) permite la reutilización académica y comercial con atribución. Al reutilizar la base se debe acreditar al INEC, enlazar la fuente e indicar las modificaciones realizadas. |
 | **5. ¿La población representada coincide con la población del problema?** | Sí. La pregunta del proyecto se refiere a la duración de las hospitalizaciones con egreso reportado en Ecuador durante 2024. Las conclusiones se limitarán a esos episodios. |
 
-[INEC — metodología de Camas y Egresos Hospitalarios 2024](https://www.ecuadorencifras.gob.ec/documentos/web-inec/Estadi
-sticas_Sociales/Camas_Egresos_Hospitalarios/2024/Metodologia_de_Camas_y_Egresos_Hospitalarios_2024.pdf)  
-[Creative Commons — tipos de licencia](https://creativecommons.org/cc-licenses/)
+- [INEC — metodología de Camas y Egresos Hospitalarios 2024](https://www.ecuadorencifras.gob.ec/documentos/web-inec/Estadisticas_Sociales/Camas_Egresos_Hospitalarios/2024/Metodologia_de_Camas_y_Egresos_Hospitalarios_2024.pdf)
+- [Creative Commons — tipos de licencia](https://creativecommons.org/cc-licenses/)
 
 ## 4. Datos personales y técnicas de protección
 
